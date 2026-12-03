@@ -116,7 +116,7 @@ const html = `<!DOCTYPE html>
 </main>
 
 <footer>
-  <div class="wrap">© ${esc(c.name)} — ${esc(c.street)}, ${esc(c.city)} — ${esc(c.phone)}${d.footer.note ? ' — ' + esc(d.footer.note) : ''}</div>
+  <div class="wrap">© ${esc(c.name)} — ${esc(c.street)}, ${esc(c.city)} — ${esc(c.phone)}${d.footer.note ? ` — <a href="https://gustwebdesign.be/" target="_blank" rel="noopener">${esc(d.footer.note)}</a>` : ''}</div>
 </footer>
 
 </body>

@@ -1,11 +1,11 @@
 backend:
   name: github
-  repo: Gustschadron/orthopedie-degroote   # <- aanpassen
+  repo: Gustschadron/orthopedie-degroote   
   branch: main
-  base_url: https://orthopedie-degroote.gustscd.workers.dev/             # <- aanpassen (zelfde domein als de site)
+  base_url: https://orthopedie-degroote.gustscd.workers.dev/             
   auth_endpoint: api/auth
 
-publish_mode: simple        # zet op "editorial_workflow" als jij wijzigingen van de klant eerst wil goedkeuren
+publish_mode: simple      
 locale: nl
 media_folder: static/uploads
 public_folder: /uploads
